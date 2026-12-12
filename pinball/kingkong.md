@@ -19,3 +19,7 @@ Here's my strategy for King Kong (Stern, 2025):
 * **T-Rex Battle**: I always go for the red arrows during Pummel. Note that red arrows extend the Pummel timer, and every button hit increases the value of all subsequent button hits *for the all Pummels for the rest of the entire T-Rex Battle, not just the current Pummel*, so the value can really add up across Pummels.
 * **NYC Events**: I like to pick Stage Fright with Limited Flips first, although Manhattan Rampage with Limited Flips can also be pretty valuable. With Limited Flips, I'll hold the flippers up and only release to flip. When I have the punchback target lit to advance to the next phase in Stage Fright, I'll go for the red arrows to increase value, except I'll ignore the +1x from completing the flashing drop targets unless I already have only 1 left, or I'll go straight for the punchback target if I'm running low on flips.
 * **King Kombos**: I'll go for at least power-up level 3, but continue the combo until I miss a shot, then I'll go for the Power-Up target to cash it in. If I get at least level 3, I'll use the power-up time to go for climb arrows and Lost Temple glyphs -- shoot the right spinner for a climb arrow, then shoot the flashing drop target for a Lost Temple glyph. Rinse and repeat until time runs out.
+
+# Additional Resources
+
+* [Rulesheet](https://pinballrulesheets.com/stern/king-kong-myth-of-terror-island-rulesheet)
