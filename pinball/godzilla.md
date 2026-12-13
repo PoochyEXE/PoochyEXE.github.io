@@ -16,6 +16,20 @@ My Godzilla (Stern, 2021) strategy:
 7. Making it at least halfway through two Tier 1 Kaiju Battles unlocks Tier 2, but note that if you failed a Tier 1 in the current city and start a Tier 2, it locks you out of the Tier 1. So I make sure to complete Titanosaurus if I timed it out, then for Tier 2 I find Godzilla & Anguirus VS King Ghidorah & Gigan (bottom) is usually the most valuable. I'll usually select Fight a couple times, unless I have Rodan running in which case I'll pick Flee to double the jackpot before Rodan times out.
 8. If I've made it this far, I'll travel to another city, prioritize Kaiju Battles, then if it's ball 3 and I've qualified Planet X, I'll go for that.
 
+# Godzilla Power-Up Choices
+
+My choices up to Level 7, past that the choices are a bit closer and dependent on board state:
+
+1. **Level 1:** I'll usually go for Destroy Saucer or Saucer Attack +3 seconds if they come up, otherwise the others aren't particularly valuable.
+2. **Level 2 (Tier 1 Battle Timers +20 secs. or Tier 1 Battle Time Bonus 5x):** +20 seconds. Completing a Tier 1 battle in one attempt gives 10x Time Bonus, and while this stacks with the 5x from Power-Up if you pick it, I prefer a safer 10&nbsp;x&nbsp;(N&nbsp;+&nbsp;20) over a riskier 50&nbsp;x&nbsp;N. Also note that if you finish with less than N = 5 seconds left, 50&nbsp;x&nbsp;N is actually worth less.
+3. **Level 3 (Destruction Jackpot +3 secs. or Tier 2 Battle Timers +20 secs.):** Destruction Jackpot +3 seconds.
+  * In Tier 2, usually by the 3rd Fight or Flee, my Flee Jackpot is already high enough that I don't want to risk losing it by draining, and an extra 20 seconds won't change that so it ends up being unnecessary.
+  * Destruction Jackpot on the other hand, if I miss, with +3 seconds I usually have enough time to shoot the center spinner to get the ball back up to the upper flipper then take another shot at the Destruction Jackpot, so the +3 seconds is very useful.
+4. **Level 4 (Monster Zero or Terror of Mechagodzilla)**: Terror of Mechagodzilla if available, it's much more valuable.
+5. **Level 5 (Collect Imposter or Rage Combo +3 secs.)**: Collect Imposter, Imposter awards are pretty valuable while I usually don't go for Rage Combo
+6. **Level 6 (Rodan 2x Scoring +15 secs. or Magna-Grab 2x)**: Rodan, I don't go for Magna-Grab much.
+7. **Level 7 (Super Spinner +2x or Loops 2x)**: Super Spinner, I don't go for loops much either (aside from Destruction Jackpot) since it's a very dangerous shot if you miss or the ball goes 3/4ths of the way around the loop and comes back down.
+
 # Additional Resources
 * [Tilt Forums rulesheet](https://tiltforums.com/t/stern-godzilla-rulesheet/7210)
 * [Official rulesheet](https://sternpinball.com/wp-content/uploads/2022/06/Godzilla-Rulesheet.pdf)
