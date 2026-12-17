@@ -20,7 +20,7 @@ I pick Island Scene modes based on board state:
 
 # Other Modes
 
-* **Deadeye**: I aim for the left inlane, and I prioritize speed, trying to fire shortly after the ball settles in the shooter lane. I mainly focus on the shooter gauge, glancing over to see where the *previous* ball went, i.e. I fire ball 1, fire ball 2, glance over to see where ball 1 went, fire ball 3, glance to see where ball 2 went, and so on.
+* **Deadeye**: I aim for the left inlane (worth 3x), and I prioritize speed, trying to fire shortly after the ball settles in the shooter lane. I mainly focus on the shooter gauge, glancing over to see where the *previous* ball went, i.e. I fire ball 1, fire ball 2, glance over to see where ball 1 went, fire ball 3, glance to see where ball 2 went, and so on.
   * If you get the Deadeye Jackpot, it takes 3 regular Deadeye shots to re-light it. Meanwhile, even if you don't collect it, the value keeps increasing with every regular Deadeye shot. So I ignore the Deadeye Jackpot until I hear the countdown. I'll usually start going for it at around 7 seconds left, maybe even lower if I'm really confident I have the river skill shot dialed in.
   * For comparison:
     * As a baseline, 3 left outlane shots -> jackpot -> 3 more left outlane shots -> jackpot would be worth 63M. But that second jackpot alone would be 27M, so if you run out of time before then, that's over 40% of your potential score for the mode that you're leaving on the table.
