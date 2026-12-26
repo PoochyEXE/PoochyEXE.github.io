@@ -17,7 +17,7 @@ My Godzilla (Stern, 2021) strategy:
 7. Making it at least halfway through two Tier 1 Kaiju Battles unlocks Tier 2, but note that if you failed a Tier 1 in the current city and start a Tier 2, it locks you out of the Tier 1. So I make sure to complete Titanosaurus if I timed it out, then for Tier 2 I find Godzilla & Anguirus VS King Ghidorah & Gigan (bottom) is usually the most valuable. My strategy for it is as follows:
    * First, I'll usually try to bring in at least a partial Heat Ray charge.
    * I'll shoot the center spinner to get switch hits and charge up the Heat Ray more if it's not already full. Right spinner also works, particularly if Heat Ray is already fully charged or close to it
-   * Once the Flee Jackpot is lit, I'll try for the +1x at the right ramp, then center ramp -> loop for another +2x. If I miss the loop, I usually won't make a second attempt.
+   * Once the Flee Jackpot is lit, I'll try for the +1x at the right ramp, and center spinner -> loop for another +2x. If I miss the loop after hitting the center spinner, I usually won't make a second attempt.
    * On the first Fight or Flee, I'll usually pick Fight. If I do **not** have Rodan running, I'll repeat the above a second time.
    * After the 2nd Fight (or the 1st Fight if I have Rodan running), I'll shoot the spinners for switch hits, then as soon as I've reached the switch hit requirement, I'll use the Heat Ray to collect all shots for +5x then shoot straight for the building. At this point I'll usually pick Flee.
 9. If I've made it this far, I'll travel to another city, prioritize Kaiju Battles, then if it's ball 3 and I've qualified Planet X, I'll go for that.
